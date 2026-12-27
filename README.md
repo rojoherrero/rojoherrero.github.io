@@ -21,3 +21,7 @@ python3 -m http.server 8000
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/sergiorojoherrero)
+
+## License
+
+This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.

@@ -33,329 +33,307 @@
   </head>
 
   <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
+    <a class="skip-link" href="#main-content">Skip to projects</a>
 
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="#main-content">Sergio Rojo Herrero</a>
-        <div class="header-controls">
-          <nav class="site-nav" aria-label="Primary">
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-          </nav>
-          <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle color theme">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"></circle>
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-            </svg>
-            <span id="theme-toggle-label">Dark mode</span>
-          </button>
-        </div>
-      </div>
-    </header>
-
-    <main id="main-content">
-      <section class="container hero" id="about" aria-labelledby="hero-title">
-        <p class="eyebrow">Software Engineering · Spare-Time Projects</p>
-        <h1 id="hero-title">Sergio Rojo Herrero</h1>
-        <p class="lead">
-          Exploring distributed polyglot platforms and privacy-first, local-first software in my spare time — driven by formal contracts, clean architecture, and spec-driven AI-assisted engineering.
-        </p>
-        <div class="actions">
-          <a class="button-primary" href="#projects">Explore Projects</a>
-          <a
-            class="button-secondary"
-            href="https://www.linkedin.com/in/sergiorojoherrero"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
-            </svg>
-            <span>Connect on LinkedIn</span>
-          </a>
-        </div>
-      </section>
-
-      <section class="container section" id="projects" aria-labelledby="projects-title">
-        <div class="section-header">
-          <h2 id="projects-title">Spare-Time Projects</h2>
-          <p class="section-intro">
-            All projects showcased here are personal, open-source initiatives built in my spare time — exploring polyglot distributed architecture and local-first Rust systems.
+    <div class="page-shell">
+      <header class="sidebar">
+        <div class="sidebar-top">
+          <p class="eyebrow">Software Engineering · Spare-Time Projects</p>
+          <h1>Sergio Rojo Herrero</h1>
+          <p class="lead">
+            Exploring distributed polyglot platforms and privacy-first, local-first software in my spare time — driven by formal contracts, clean architecture, and spec-driven AI-assisted engineering.
           </p>
+
+          <nav class="side-nav" aria-label="Projects">
+            <a href="#project-rivendell" class="is-active" aria-current="location">
+              <span class="nav-indicator" aria-hidden="true"></span>
+              <span>The Forge of Rivendell</span>
+            </a>
+            <a href="#project-foliopulse">
+              <span class="nav-indicator" aria-hidden="true"></span>
+              <span>Folio Pulse</span>
+            </a>
+            <a href="#other-projects">
+              <span class="nav-indicator" aria-hidden="true"></span>
+              <span>Other Small Projects</span>
+            </a>
+          </nav>
         </div>
 
-        <div class="project-list">
-          <!-- Rivendell Forge -->
-          <article class="project-card" aria-labelledby="project-rivendell">
-            <div class="project-top">
-              <div>
-                <h3 id="project-rivendell">The Forge of Rivendell</h3>
-                <p class="project-subtitle">Polyglot microservices &amp; microfrontends platform</p>
-              </div>
-              <span class="status-badge">Active · Slices 1–10 Complete</span>
-            </div>
+        <div class="sidebar-bottom">
+          <p class="contact-note">LinkedIn is my sole point of contact.</p>
+          <div class="sidebar-actions">
+            <a
+              class="button-primary"
+              href="https://www.linkedin.com/in/sergiorojoherrero"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+              </svg>
+              <span>Connect on LinkedIn</span>
+            </a>
 
-            <p class="project-summary">
-              A 10-repository polyglot platform developed incrementally in vertical slices using formal Protobuf and OpenAPI contracts, Architecture Decision Records, and spec-driven AI-assisted engineering. Backend services in Rust, Go, and Swift 6 communicate over NATS JetStream and gRPC behind a Rust edge gateway, serving a Module Federation and WebAssembly console.
-            </p>
-
-            <ul class="highlights">
-              <li>
-                <strong>Event-driven polyglot backend:</strong> Go, Rust, and Swift 6 microservices backed by PostgreSQL 17, NATS JetStream, and Buf-managed Protobuf / gRPC contracts.
-              </li>
-              <li>
-                <strong>Zero-trust edge &amp; observability:</strong> Single-origin Rust Edge Gateway &amp; Token-Handler BFF (AEAD <code>HttpOnly</code> cookies, Ed25519 JWT/JWKS, CSRF, rate limiting), OpenBao secrets, and Grafana LGTM OpenTelemetry stack.
-              </li>
-              <li>
-                <strong>Federated frontend architecture:</strong> React 19 / TypeScript host shell (<code>@module-federation/vite</code>) loading Inventory, Workforce, and Go + WebAssembly Commerce remotes.
-              </li>
-              <li>
-                <strong>Verification-first engineering:</strong> 83%–98% test coverage across all 9 services and microfrontends, Bruno API collections, and full local Podman Compose orchestration.
-              </li>
-            </ul>
-
-            <ul class="tag-list" aria-label="Technologies used in The Forge of Rivendell">
-              <li>Rust</li>
-              <li>Go</li>
-              <li>Swift 6</li>
-              <li>React 19</li>
-              <li>TypeScript</li>
-              <li>WebAssembly</li>
-              <li>NATS JetStream</li>
-              <li>PostgreSQL 17</li>
-              <li>Protobuf / gRPC</li>
-              <li>OpenBao</li>
-              <li>OpenTelemetry</li>
-            </ul>
-
-            <div class="project-links">
-              <a
-                class="project-link-primary"
-                href="https://github.com/rojoherrero/rivendell-forge-docs"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>Architecture &amp; Docs Hub</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17 17 7M7 7h10v10"></path>
-                </svg>
-              </a>
-            </div>
-
-            <details class="repo-drawer">
-              <summary>Browse all 10 repositories</summary>
-              <div class="repo-groups">
-                <div class="repo-group">
-                  <h4>Architecture &amp; Contracts</h4>
-                  <ul>
-                    <li>
-                      <a href="https://github.com/rojoherrero/rivendell-forge-docs" target="_blank" rel="noopener noreferrer">rivendell-forge-docs</a>
-                      <span>Specs, ADRs, Protobuf/OpenAPI contracts, local Podman Compose infra</span>
-                    </li>
-                  </ul>
-                </div>
-
-                <div class="repo-group">
-                  <h4>Backend Services &amp; Edge Gateway</h4>
-                  <ul>
-                    <li>
-                      <a href="https://github.com/rojoherrero/rivendell-forge-gateway" target="_blank" rel="noopener noreferrer">rivendell-forge-gateway</a>
-                      <span>Rust · Edge Gateway &amp; Token-Handler BFF</span>
-                    </li>
-                    <li>
-                      <a href="https://github.com/rojoherrero/rivendell-forge-identity" target="_blank" rel="noopener noreferrer">rivendell-forge-identity</a>
-                      <span>Go · Ed25519 JWT/JWKS, refresh tokens, RBAC</span>
-                    </li>
-                    <li>
-                      <a href="https://github.com/rojoherrero/rivendell-forge-smiths" target="_blank" rel="noopener noreferrer">rivendell-forge-smiths</a>
-                      <span>Rust · Workforce roster, ranks, event-driven lifecycle</span>
-                    </li>
-                    <li>
-                      <a href="https://github.com/rojoherrero/rivendell-forge-materials" target="_blank" rel="noopener noreferrer">rivendell-forge-materials</a>
-                      <span>Swift 6 · Material ledger &amp; atomic gRPC reservations</span>
-                    </li>
-                    <li>
-                      <a href="https://github.com/rojoherrero/rivendell-forge-commissions" target="_blank" rel="noopener noreferrer">rivendell-forge-commissions</a>
-                      <span>Go · Patron commissions, quoting &amp; lifecycle tracking</span>
-                    </li>
-                  </ul>
-                </div>
-
-                <div class="repo-group">
-                  <h4>Host Shell &amp; Microfrontends</h4>
-                  <ul>
-                    <li>
-                      <a href="https://github.com/rojoherrero/rivendell-forge-web" target="_blank" rel="noopener noreferrer">rivendell-forge-web</a>
-                      <span>React 19 / TS · Module Federation host shell &amp; WASM bridge</span>
-                    </li>
-                    <li>
-                      <a href="https://github.com/rojoherrero/rivendell-forge-mf-inventory" target="_blank" rel="noopener noreferrer">rivendell-forge-mf-inventory</a>
-                      <span>React 19 / TS · Materials Vault remote</span>
-                    </li>
-                    <li>
-                      <a href="https://github.com/rojoherrero/rivendell-forge-mf-workforce" target="_blank" rel="noopener noreferrer">rivendell-forge-mf-workforce</a>
-                      <span>React 19 / TS · Roster, Workbench &amp; Identity remote</span>
-                    </li>
-                    <li>
-                      <a href="https://github.com/rojoherrero/rivendell-forge-mf-commerce" target="_blank" rel="noopener noreferrer">rivendell-forge-mf-commerce</a>
-                      <span>Go + WASM · Staff Commissions remote</span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </details>
-          </article>
-
-          <!-- Folio Pulse -->
-          <article class="project-card" aria-labelledby="project-foliopulse">
-            <div class="project-top">
-              <div>
-                <h3 id="project-foliopulse">Folio Pulse</h3>
-                <p class="project-subtitle">Privacy-first, local-first EUR investment portfolio tracker</p>
-              </div>
-              <span class="status-badge">Active · Desktop &amp; LAN Sync Ready</span>
-            </div>
-
-            <p class="project-summary">
-              A lightweight, pure-Rust desktop application for tracking EUR-denominated portfolios of European UCITS ETFs/ETCs and cryptocurrencies — with zero cloud accounts, zero telemetry, local SQLite storage, and strictly LAN-only peer-to-peer sync built on a shared core preparing for a native Android companion via UniFFI.
-            </p>
-
-            <ul class="highlights">
-              <li>
-                <strong>Local-first EUR portfolio tracking:</strong> Weighted-average cost basis, unrealized P&amp;L, interactive value vs. cost-basis and allocation charts, European CSV import/export, and per-asset DCA schedules with 1-click logging.
-              </li>
-              <li>
-                <strong>Strictly LAN-only bidirectional sync:</strong> mDNS discovery, 120s QR pairing, Ed25519 pinned mTLS 1.3 transport (<code>rustls</code>), Hybrid Logical Clocks (HLC), and a <code>LanGuard</code> blocking non-LAN subnets.
-              </li>
-              <li>
-                <strong>Shared Rust core &amp; hexagonal architecture:</strong> Clean <code>domain / ports / infra / services / sync</code> separation in <code>folio-pulse-core</code> (85.9% coverage, 88.2% sync mutation score via <code>cargo-mutants</code>), targeting Kotlin + Jetpack Compose via UniFFI next.
-              </li>
-              <li>
-                <strong>Multi-provider market data:</strong> Eulerpool (UCITS ETFs/ETCs), CoinGecko (crypto), and OpenFIGI (ISIN resolution) with smart local TTL caching.
-              </li>
-            </ul>
-
-            <ul class="tag-list" aria-label="Technologies used in Folio Pulse">
-              <li>Rust</li>
-              <li>egui / eframe</li>
-              <li>SQLite</li>
-              <li>mTLS 1.3</li>
-              <li>mDNS</li>
-              <li>HLC Sync</li>
-              <li>UniFFI</li>
-              <li>Hexagonal Architecture</li>
-            </ul>
-
-            <div class="project-links">
-              <a
-                class="project-link-primary"
-                href="https://github.com/rojoherrero/folio-pulse"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>Source Code (folio-pulse)</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17 17 7M7 7h10v10"></path>
-                </svg>
-              </a>
-              <a
-                class="project-link-secondary"
-                href="https://github.com/rojoherrero/folio-pulse-docs"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>Architecture &amp; Sync Protocol</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17 17 7M7 7h10v10"></path>
-                </svg>
-              </a>
-            </div>
-          </article>
-        </div>
-
-        <div class="other-projects" aria-labelledby="other-projects-title">
-          <h3 id="other-projects-title" class="subheading">Other Small Projects</h3>
-          <div class="mini-project-grid">
-            <article class="mini-project-card">
-              <div class="mini-project-header">
-                <h4>
-                  <a href="https://github.com/rojoherrero/rosario" target="_blank" rel="noopener noreferrer">
-                    <span>Rosario</span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M7 17 17 7M7 7h10v10"></path>
-                    </svg>
-                  </a>
-                </h4>
-              </div>
-              <p>
-                Printable A4 and mobile-screen Catholic devotional booklets typeset in LuaLaTeX (Spanish and bilingual Spanish / Ecclesiastical Latin editions) with Make build targets.
-              </p>
-              <ul class="mini-tags" aria-label="Technologies used in Rosario">
-                <li>LuaLaTeX</li>
-                <li>Make</li>
-                <li>BibLaTeX</li>
-              </ul>
-            </article>
-
-            <article class="mini-project-card">
-              <div class="mini-project-header">
-                <h4>
-                  <a href="https://github.com/rojoherrero/webp2png" target="_blank" rel="noopener noreferrer">
-                    <span>webp2png</span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M7 17 17 7M7 7h10v10"></path>
-                    </svg>
-                  </a>
-                </h4>
-              </div>
-              <p>
-                Safe, deterministic Bash CLI utility for batch-converting WebP images to PNG across <code>dwebp</code>, ImageMagick, and <code>ffmpeg</code> with dry-run mode and automated tests.
-              </p>
-              <ul class="mini-tags" aria-label="Technologies used in webp2png">
-                <li>Bash</li>
-                <li>CLI</li>
-                <li>Shell</li>
-              </ul>
-            </article>
+            <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle color theme">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+              </svg>
+              <span id="theme-toggle-label">Dark mode</span>
+            </button>
           </div>
-        </div>
-      </section>
 
-      <section class="container section" id="contact" aria-labelledby="contact-title">
-        <div class="contact-card">
-          <div>
-            <h2 id="contact-title">Contact</h2>
-            <p class="contact-text">
-              Interested in distributed systems, Rust/Go architecture, or spec-driven engineering? LinkedIn is my sole point of contact.
+          <p class="copyright">&copy; Sergio Rojo Herrero</p>
+        </div>
+      </header>
+
+      <main id="main-content" class="content-column">
+        <section class="projects-section" id="projects" aria-labelledby="projects-title">
+          <div class="section-header">
+            <h2 id="projects-title">Spare-Time Projects</h2>
+            <p class="section-intro">
+              All projects showcased here are personal, open-source initiatives built in my spare time.
             </p>
           </div>
-          <a
-            class="button-primary"
-            href="https://www.linkedin.com/in/sergiorojoherrero"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
-            </svg>
-            <span>Connect on LinkedIn</span>
-          </a>
-        </div>
-      </section>
-    </main>
 
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>&copy; Sergio Rojo Herrero</p>
-        <a
-          href="https://www.linkedin.com/in/sergiorojoherrero"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          LinkedIn
-        </a>
-      </div>
-    </footer>
+          <div class="project-list">
+            <!-- Rivendell Forge -->
+            <article class="project-card" id="project-rivendell" aria-labelledby="project-rivendell-title">
+              <div class="project-top">
+                <div>
+                  <h3 id="project-rivendell-title">The Forge of Rivendell</h3>
+                  <p class="project-subtitle">Polyglot microservices &amp; microfrontends platform</p>
+                </div>
+                <span class="status-badge">Active · Slices 1–10 Complete</span>
+              </div>
+
+              <p class="project-summary">
+                A 10-repository polyglot platform developed incrementally in vertical slices using formal Protobuf and OpenAPI contracts, Architecture Decision Records, and spec-driven AI-assisted engineering. Backend services in Rust, Go, and Swift 6 communicate over NATS JetStream and gRPC behind a Rust edge gateway, serving a Module Federation and WebAssembly console.
+              </p>
+
+              <ul class="highlights">
+                <li>
+                  <strong>Event-driven polyglot backend:</strong> Go, Rust, and Swift 6 microservices backed by PostgreSQL 17, NATS JetStream, and Buf-managed Protobuf / gRPC contracts.
+                </li>
+                <li>
+                  <strong>Zero-trust edge &amp; observability:</strong> Single-origin Rust Edge Gateway &amp; Token-Handler BFF (AEAD <code>HttpOnly</code> cookies, Ed25519 JWT/JWKS, CSRF, rate limiting), OpenBao secrets, and Grafana LGTM OpenTelemetry stack.
+                </li>
+                <li>
+                  <strong>Federated frontend architecture:</strong> React 19 / TypeScript host shell (<code>@module-federation/vite</code>) loading Inventory, Workforce, and Go + WebAssembly Commerce remotes.
+                </li>
+                <li>
+                  <strong>Verification-first engineering:</strong> 83%–98% test coverage across all 9 services and microfrontends, Bruno API collections, and full local Podman Compose orchestration.
+                </li>
+              </ul>
+
+              <ul class="tag-list" aria-label="Technologies used in The Forge of Rivendell">
+                <li>Rust</li>
+                <li>Go</li>
+                <li>Swift 6</li>
+                <li>React 19</li>
+                <li>TypeScript</li>
+                <li>WebAssembly</li>
+                <li>NATS JetStream</li>
+                <li>PostgreSQL 17</li>
+                <li>Protobuf / gRPC</li>
+                <li>OpenBao</li>
+                <li>OpenTelemetry</li>
+              </ul>
+
+              <div class="project-links">
+                <a
+                  class="project-link-primary"
+                  href="https://github.com/rojoherrero/rivendell-forge-docs"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>Architecture &amp; Docs Hub</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+
+              <details class="repo-drawer">
+                <summary>Browse all 10 repositories</summary>
+                <div class="repo-groups">
+                  <div class="repo-group">
+                    <h4>Architecture &amp; Contracts</h4>
+                    <ul>
+                      <li>
+                        <a href="https://github.com/rojoherrero/rivendell-forge-docs" target="_blank" rel="noopener noreferrer">rivendell-forge-docs</a>
+                        <span>Specs, ADRs, Protobuf/OpenAPI contracts, local Podman Compose infra</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="repo-group">
+                    <h4>Backend Services &amp; Edge Gateway</h4>
+                    <ul>
+                      <li>
+                        <a href="https://github.com/rojoherrero/rivendell-forge-gateway" target="_blank" rel="noopener noreferrer">rivendell-forge-gateway</a>
+                        <span>Rust · Edge Gateway &amp; Token-Handler BFF</span>
+                      </li>
+                      <li>
+                        <a href="https://github.com/rojoherrero/rivendell-forge-identity" target="_blank" rel="noopener noreferrer">rivendell-forge-identity</a>
+                        <span>Go · Ed25519 JWT/JWKS, refresh tokens, RBAC</span>
+                      </li>
+                      <li>
+                        <a href="https://github.com/rojoherrero/rivendell-forge-smiths" target="_blank" rel="noopener noreferrer">rivendell-forge-smiths</a>
+                        <span>Rust · Workforce roster, ranks, event-driven lifecycle</span>
+                      </li>
+                      <li>
+                        <a href="https://github.com/rojoherrero/rivendell-forge-materials" target="_blank" rel="noopener noreferrer">rivendell-forge-materials</a>
+                        <span>Swift 6 · Material ledger &amp; atomic gRPC reservations</span>
+                      </li>
+                      <li>
+                        <a href="https://github.com/rojoherrero/rivendell-forge-commissions" target="_blank" rel="noopener noreferrer">rivendell-forge-commissions</a>
+                        <span>Go · Patron commissions, quoting &amp; lifecycle tracking</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="repo-group">
+                    <h4>Host Shell &amp; Microfrontends</h4>
+                    <ul>
+                      <li>
+                        <a href="https://github.com/rojoherrero/rivendell-forge-web" target="_blank" rel="noopener noreferrer">rivendell-forge-web</a>
+                        <span>React 19 / TS · Module Federation host shell &amp; WASM bridge</span>
+                      </li>
+                      <li>
+                        <a href="https://github.com/rojoherrero/rivendell-forge-mf-inventory" target="_blank" rel="noopener noreferrer">rivendell-forge-mf-inventory</a>
+                        <span>React 19 / TS · Materials Vault remote</span>
+                      </li>
+                      <li>
+                        <a href="https://github.com/rojoherrero/rivendell-forge-mf-workforce" target="_blank" rel="noopener noreferrer">rivendell-forge-mf-workforce</a>
+                        <span>React 19 / TS · Roster, Workbench &amp; Identity remote</span>
+                      </li>
+                      <li>
+                        <a href="https://github.com/rojoherrero/rivendell-forge-mf-commerce" target="_blank" rel="noopener noreferrer">rivendell-forge-mf-commerce</a>
+                        <span>Go + WASM · Staff Commissions remote</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+            </article>
+
+            <!-- Folio Pulse -->
+            <article class="project-card" id="project-foliopulse" aria-labelledby="project-foliopulse-title">
+              <div class="project-top">
+                <div>
+                  <h3 id="project-foliopulse-title">Folio Pulse</h3>
+                  <p class="project-subtitle">Privacy-first, local-first EUR investment portfolio tracker</p>
+                </div>
+                <span class="status-badge">Active · Desktop &amp; LAN Sync Ready</span>
+              </div>
+
+              <p class="project-summary">
+                A lightweight, pure-Rust desktop application for tracking EUR-denominated portfolios of European UCITS ETFs/ETCs and cryptocurrencies — with zero cloud accounts, zero telemetry, local SQLite storage, and strictly LAN-only peer-to-peer sync built on a shared core preparing for a native Android companion via UniFFI.
+              </p>
+
+              <ul class="highlights">
+                <li>
+                  <strong>Local-first EUR portfolio tracking:</strong> Weighted-average cost basis, unrealized P&amp;L, interactive value vs. cost-basis and allocation charts, European CSV import/export, and per-asset DCA schedules with 1-click logging.
+                </li>
+                <li>
+                  <strong>Strictly LAN-only bidirectional sync:</strong> mDNS discovery, 120s QR pairing, Ed25519 pinned mTLS 1.3 transport (<code>rustls</code>), Hybrid Logical Clocks (HLC), and a <code>LanGuard</code> blocking non-LAN subnets.
+                </li>
+                <li>
+                  <strong>Shared Rust core &amp; hexagonal architecture:</strong> Clean <code>domain / ports / infra / services / sync</code> separation in <code>folio-pulse-core</code> (85.9% coverage, 88.2% sync mutation score via <code>cargo-mutants</code>), targeting Kotlin + Jetpack Compose via UniFFI next.
+                </li>
+                <li>
+                  <strong>Multi-provider market data:</strong> Eulerpool (UCITS ETFs/ETCs), CoinGecko (crypto), and OpenFIGI (ISIN resolution) with smart local TTL caching.
+                </li>
+              </ul>
+
+              <ul class="tag-list" aria-label="Technologies used in Folio Pulse">
+                <li>Rust</li>
+                <li>egui / eframe</li>
+                <li>SQLite</li>
+                <li>mTLS 1.3</li>
+                <li>mDNS</li>
+                <li>HLC Sync</li>
+                <li>UniFFI</li>
+                <li>Hexagonal Architecture</li>
+              </ul>
+
+              <div class="project-links">
+                <a
+                  class="project-link-primary"
+                  href="https://github.com/rojoherrero/folio-pulse"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>Source Code (folio-pulse)</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <a
+                  class="project-link-secondary"
+                  href="https://github.com/rojoherrero/folio-pulse-docs"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>Architecture &amp; Sync Protocol</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="other-projects" id="other-projects" aria-labelledby="other-projects-title">
+            <h3 id="other-projects-title" class="subheading">Other Small Projects</h3>
+            <div class="mini-project-grid">
+              <article class="mini-project-card">
+                <div class="mini-project-header">
+                  <h4>
+                    <a href="https://github.com/rojoherrero/rosario" target="_blank" rel="noopener noreferrer">
+                      <span>Rosario</span>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"></path>
+                      </svg>
+                    </a>
+                  </h4>
+                </div>
+                <p>
+                  Printable A4 and mobile-screen Catholic devotional booklets typeset in LuaLaTeX (Spanish and bilingual Spanish / Ecclesiastical Latin editions) with Make build targets.
+                </p>
+                <ul class="mini-tags" aria-label="Technologies used in Rosario">
+                  <li>LuaLaTeX</li>
+                  <li>Make</li>
+                  <li>BibLaTeX</li>
+                </ul>
+              </article>
+
+              <article class="mini-project-card">
+                <div class="mini-project-header">
+                  <h4>
+                    <a href="https://github.com/rojoherrero/webp2png" target="_blank" rel="noopener noreferrer">
+                      <span>webp2png</span>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"></path>
+                      </svg>
+                    </a>
+                  </h4>
+                </div>
+                <p>
+                  Safe, deterministic Bash CLI utility for batch-converting WebP images to PNG across <code>dwebp</code>, ImageMagick, and <code>ffmpeg</code> with dry-run mode and automated tests.
+                </p>
+                <ul class="mini-tags" aria-label="Technologies used in webp2png">
+                  <li>Bash</li>
+                  <li>CLI</li>
+                  <li>Shell</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
   </body>
 </html>

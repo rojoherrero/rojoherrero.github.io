@@ -1,10 +1,10 @@
 # rojoherrero.github.io
 
-Zero-build static personal website for Sergio Rojo Herrero, hosted on GitHub Pages.
+Zero-build static personal website for Sergio Rojo Herrero, hosted on GitHub Pages and showcasing personal spare-time projects (**The Forge of Rivendell** and **Folio Pulse**).
 
 ## Structure
 
-- `index.html` — Semantic HTML5 page with metadata and inline SVG icons.
+- `index.html` — Semantic HTML5 page featuring project showcases, metadata, and inline SVG icons.
 - `css/styles.css` — Responsive styles with automatic light/dark mode and print styles.
 - `js/main.js` — Minimal progressive enhancement for theme switching.
 - `favicon.svg` — Vector site icon.
